@@ -1,6 +1,6 @@
 {
   "name": "vantage-statusboard",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "A Windows newsroom status board for Telestream Vantage transcodes.",
   "main": "src/main/main.js",
   "author": "KGAN Engineering",
@@ -48,6 +48,7 @@
   "overrides": {
     "@electron/get@5.1.0": {
       "undici": "^7.30.1"
-    }
+    },
+    "tar": "^8.1.7"
   }
 }
