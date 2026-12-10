@@ -1,6 +1,6 @@
 {
   "name": "vantage-statusboard",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "A Windows newsroom status board for Telestream Vantage transcodes.",
   "main": "src/main/main.js",
   "author": "KGAN Engineering",
@@ -15,10 +15,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "electron": "^45.2.2",
+    "electron": "^45.7.0",
     "electron-builder": "^26.18.1",
-    "eslint": "^10.14.0",
-    "globals": "^17.14.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   },
   "build": {
     "appId": "com.sbg.kgan.vantage-statusboard",
